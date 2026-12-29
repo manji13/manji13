@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:0d1b3e,100:1a0533&height=220&section=header&text=Manjitha%20Kavishan&fontSize=56&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20MERN%20Stack%20Developer&descAlignY=58&descSize=20&descColor=a855f7" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f766e,100:1e1b4b&height=230&section=header&text=Manjitha%20Kavishan&fontSize=52&fontColor=ffffff&desc=Full%20Stack%20Engineer%20%7C%20Software%20Engineer&descSize=20&descAlignY=72" width="100%" alt="Manjitha Kavishan"/>
  
 <div align="center">
  
 # 👋 Hi, I'm Manjitha Kavishan
  
-### 🚀 Full Stack Engineer | MERN Stack Developer | API Enthusiast
+### 🚀 Full Stack Engineer | Software Engineer
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Creative+Full+Stack+Engineer+🚀;MERN+Stack+%7C+React+%7C+Node.js+💻;Building+Scalable+Web+%26+API+Systems+⚡;Always+Learning%2C+Always+Building+🔥)](https://git.io/typing-svg)
  
@@ -13,6 +13,10 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=manji13&style=for-the-badge&color=blueviolet)
 ![Followers](https://img.shields.io/github/followers/manji13?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/manji13?style=for-the-badge)
+ 
+<br><br>
+ 
+<img src="./stats.svg" width="100%" alt="Languages, stars, forks, repos and commits"/>
  
 </div>
  
@@ -24,7 +28,7 @@
  
 ```yaml
 Name       : Manjitha Kavishan
-Role       : Full Stack Engineer & MERN Stack Developer
+Role       : Full Stack Engineer | Software Engineer
 University : SLIIT, Sri Lanka 🇱🇰
  
 Frontend   : React.js, Next.js, TypeScript, Tailwind CSS
@@ -123,7 +127,6 @@ Status     : Open to Collaborate 🤝
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
  
- 
 </div>
  
 ---
@@ -134,7 +137,7 @@ Status     : Open to Collaborate 🤝
  
 ### ⭐ Thanks for Visiting My Profile ⭐
  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Let's+Build+Something+Amazing+🚀;Full+Stack+%2B+MERN+Developer+💻;Always+Open+For+Collaboration+🤝)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Let's+Build+Something+Amazing+🚀;Full+Stack+%2B+Software+Engineer+💻;Always+Open+For+Collaboration+🤝)](https://git.io/typing-svg)
  
 </div>
  
