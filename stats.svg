@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#5b21b6" stop-opacity=".8"/><stop offset="1" stop-color="#5b21b6" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="260" rx="14" fill="#0b0618"/>
+<ellipse cx="450" cy="175" rx="360" ry="75" fill="url(#g)"/>
+<rect x="85.0" y="28" width="114" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="142.0" y="49" font-size="14" font-weight="700" fill="#e9d5ff">JavaScript</text>
+<rect x="209.0" y="28" width="114" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="266.0" y="49" font-size="14" font-weight="700" fill="#67e8f9">TypeScript</text>
+<rect x="333.0" y="28" width="66" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="366.0" y="49" font-size="14" font-weight="700" fill="#f9a8d4">Java</text>
+<rect x="409.0" y="28" width="74" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="446.0" y="49" font-size="14" font-weight="700" fill="#67e8f9">React</text>
+<rect x="493.0" y="28" width="90" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="538.0" y="49" font-size="14" font-weight="700" fill="#c4b5fd">Node.js</text>
+<rect x="593.0" y="28" width="122" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="654.0" y="49" font-size="14" font-weight="700" fill="#f9a8d4">Spring Boot</text>
+<rect x="725.0" y="28" width="90" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>
+<text x="770.0" y="49" font-size="14" font-weight="700" fill="#67e8f9">MongoDB</text>
+<text x="135" y="170" font-size="40" font-weight="800" fill="#fff">8</text>
+<text x="135" y="198" font-size="13" font-weight="700" letter-spacing="4" fill="#fbbf24">STARS</text>
+<text x="345" y="170" font-size="40" font-weight="800" fill="#fff">1</text>
+<text x="345" y="198" font-size="13" font-weight="700" letter-spacing="4" fill="#c4b5fd">FORKS</text>
+<text x="555" y="170" font-size="40" font-weight="800" fill="#fff">17</text>
+<text x="555" y="198" font-size="13" font-weight="700" letter-spacing="4" fill="#38bdf8">REPOS</text>
+<text x="765" y="170" font-size="40" font-weight="800" fill="#fff">175</text>
+<text x="765" y="198" font-size="13" font-weight="700" letter-spacing="4" fill="#f472b6">COMMITS</text>
+</svg>
