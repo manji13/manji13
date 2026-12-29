@@ -1,0 +1,77 @@
+name: Update profile stats
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */12 * * *"
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'PY'
+          import json, os, urllib.request
+
+          USER = "manji13"
+
+          def get(path):
+              headers = {"Accept": "application/vnd.github+json", "User-Agent": USER}
+              token = os.getenv("GITHUB_TOKEN")
+              if token:
+                  headers["Authorization"] = "Bearer " + token
+              req = urllib.request.Request("https://api.github.com" + path, headers=headers)
+              with urllib.request.urlopen(req) as r:
+                  return json.load(r)
+
+          repos, page = [], 1
+          while True:
+              batch = get(f"/users/{USER}/repos?per_page=100&type=owner&page={page}")
+              repos += batch
+              if len(batch) < 100:
+                  break
+              page += 1
+
+          stats = [
+              ("STARS", sum(r["stargazers_count"] for r in repos), "#fbbf24"),
+              ("FORKS", sum(r["forks_count"] for r in repos), "#c4b5fd"),
+              ("REPOS", len(repos), "#38bdf8"),
+              ("COMMITS", get(f"/search/commits?q=author:{USER}&per_page=1")["total_count"], "#f472b6"),
+          ]
+
+          pills = [("JavaScript", "#e9d5ff"), ("TypeScript", "#67e8f9"), ("Java", "#f9a8d4"),
+                   ("React", "#67e8f9"), ("Node.js", "#c4b5fd"), ("Spring Boot", "#f9a8d4"),
+                   ("MongoDB", "#67e8f9")]
+
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">',
+                 '<defs><radialGradient id="g"><stop offset="0" stop-color="#5b21b6" stop-opacity=".8"/><stop offset="1" stop-color="#5b21b6" stop-opacity="0"/></radialGradient></defs>',
+                 '<rect width="900" height="260" rx="14" fill="#0b0618"/>',
+                 '<ellipse cx="450" cy="175" rx="360" ry="75" fill="url(#g)"/>']
+
+          widths = [len(n) * 8 + 34 for n, _ in pills]
+          x = (900 - sum(widths) - 10 * (len(pills) - 1)) / 2
+          for (name, color), w in zip(pills, widths):
+              svg.append(f'<rect x="{x}" y="28" width="{w}" height="32" rx="16" fill="#160f2a" stroke="#3b2d5c"/>')
+              svg.append(f'<text x="{x + w / 2}" y="49" font-size="14" font-weight="700" fill="{color}">{name}</text>')
+              x += w + 10
+
+          for i, (label, value, color) in enumerate(stats):
+              cx = 135 + i * 210
+              svg.append(f'<text x="{cx}" y="170" font-size="40" font-weight="800" fill="#fff">{value}</text>')
+              svg.append(f'<text x="{cx}" y="198" font-size="13" font-weight="700" letter-spacing="4" fill="{color}">{label}</text>')
+
+          svg.append("</svg>")
+          open("stats.svg", "w").write("\n".join(svg))
+          print([(l, v) for l, v, _ in stats])
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.svg
+          git diff --cached --quiet || git commit -m "Update stats"
+          git push
