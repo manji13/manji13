@@ -1,29 +1,142 @@
-<h1 align="center">Hi 👋, I'm Manjitha Kavishan</h1>
-<h3 align="center">A passionate frontend developer from Sri lanka</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manji-max&label=Profile%20views&color=0e75b6&style=flat" alt="manji-max" /> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently working on **I'm currently learning mern stack**
-
-- 🌱 I’m currently learning **I’m currently learning Java And Python**
-
-- 👯 I’m looking to collaborate on **I’m looking to collaborate on open-source web development projects, especially those using React and Node.**
-
-- 📫 How to reach me **manjikavi8@gmail.com**
-
-- ⚡ Fun fact **Call me as Manji**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
-
-![Aditya's github stats](https://github-readme-stats.vercel.app/api?username=manji-max&show_icons=true&theme=tokyonight) | ![Aditya GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=manji-max&theme=tokyonight) |
-| --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=manji-max&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=manji-max&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight)
-
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:0d1b3e,100:1a0533&height=220&section=header&text=Manjitha%20Kavishan&fontSize=56&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Engineer%20%7C%20MERN%20Stack%20Developer&descAlignY=58&descSize=20&descColor=a855f7" width="100%"/>
+ 
+<div align="center">
+ 
+# 👋 Hi, I'm Manjitha Kavishan
+ 
+### 🚀 Full Stack Engineer | MERN Stack Developer | API Enthusiast
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=750&lines=Creative+Full+Stack+Engineer+🚀;MERN+Stack+%7C+React+%7C+Node.js+💻;Building+Scalable+Web+%26+API+Systems+⚡;Always+Learning%2C+Always+Building+🔥)](https://git.io/typing-svg)
+ 
+<br>
+ 
+![Profile Views](https://komarev.com/ghpvc/?username=manji13&style=for-the-badge&color=blueviolet)
+![Followers](https://img.shields.io/github/followers/manji13?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/manji13?style=for-the-badge)
+ 
+</div>
+ 
+---
+ 
+# 🧑‍💻 About Me
+ 
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="350"/>
+ 
+```yaml
+Name       : Manjitha Kavishan
+Role       : Full Stack Engineer & MERN Stack Developer
+University : SLIIT, Sri Lanka 🇱🇰
+ 
+Frontend   : React.js, Next.js, TypeScript, Tailwind CSS
+Backend    : Node.js, Express.js, Java Spring Boot
+Database   : MongoDB, MySQL, Redis
+ 
+Learning   : Next.js SSR, Cloud Integrations & AI Workflows
+Passion    : Scalable Web Apps & API Architecture
+Status     : Open to Collaborate 🤝
+```
+ 
+### 🌟 Highlights
+ 
+- 🎓 Undergraduate at SLIIT
+- 💻 Full Stack MERN Developer
+- ☕ Backend development with Java Spring Boot
+- 🔗 Passionate about API Architecture
+- 🚀 Building Scalable Web Applications
+- 🤖 Exploring AI Workflows
+- 🌱 Learning Next.js SSR & Cloud Integrations
+- 🤝 Open for Collaboration
+ 
+<br clear="right"/>
+ 
+---
+ 
+# 🛠️ Tech Stack
+ 
+<div align="center">
+ 
+## Frontend
+ 
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind&theme=dark)](https://skillicons.dev)
+ 
+## Backend
+ 
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,java,spring&theme=dark)](https://skillicons.dev)
+ 
+## Databases
+ 
+[![My Skills](https://skillicons.dev/icons?i=mongodb,mysql,redis&theme=dark)](https://skillicons.dev)
+ 
+## Tools
+ 
+[![My Skills](https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark)](https://skillicons.dev)
+ 
+</div>
+ 
+---
+ 
+# 📊 GitHub Stats
+ 
+<div align="center">
+ 
+<img src="https://streak-stats.demolab.com?user=manji13&theme=tokyonight&hide_border=false" width="70%"/>
+ 
+</div>
+ 
+---
+ 
+# 📈 Contribution Graph
+ 
+<div align="center">
+ 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=manji13&theme=tokyo-night&bg_color=0d1117&color=00d4ff&line=a855f7&point=ffffff&area=true" width="100%"/>
+ 
+</div>
+ 
+---
+ 
+# 🚀 Current Focus
+ 
+```text
+⚛️ React & Next.js Projects
+🌐 MERN Stack Development
+☕ Spring Boot APIs
+☁️ Cloud Integrations
+🤖 AI Workflows
+```
+ 
+---
+ 
+# 🌐 Connect With Me
+ 
+<div align="center">
+ 
+<a href="https://github.com/manji13">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+ 
+<a href="https://www.linkedin.com/in/manjitha-kavishan-35b645339/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+ 
+<a href="mailto:Manjikavi8@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+ 
+ 
+</div>
+ 
+---
+ 
+<div align="center">
+ 
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"/>
+ 
+### ⭐ Thanks for Visiting My Profile ⭐
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Let's+Build+Something+Amazing+🚀;Full+Stack+%2B+MERN+Developer+💻;Always+Open+For+Collaboration+🤝)](https://git.io/typing-svg)
+ 
+</div>
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0533,50:0d1b3e,100:0a0e1a&height=140&section=footer"/>
+ 
